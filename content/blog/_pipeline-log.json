@@ -6838,5 +6838,105 @@
     "stage": "publish",
     "file": "multimodal-ai-pricing-roi-creators.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-11-30T22:29:24.474Z",
+    "stage": "prepare",
+    "series": "physical-ai-workplace-revolution",
+    "post": "what-is-physical-ai-explained",
+    "title": "Physical AI Explained: What Happens When AI Leaves the Computer",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 6,
+      "engagement": 8,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 10,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17301,
+        "tokens_in": 4009,
+        "tokens_out": 1466
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 14149,
+        "tokens_in": 1638,
+        "tokens_out": 1202
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17354,
+        "tokens_in": 1454,
+        "tokens_out": 1350
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 712,
+        "tokens_in": 1508,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 21660,
+        "tokens_in": 4009,
+        "tokens_out": 1838
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 16773,
+        "tokens_in": 2010,
+        "tokens_out": 1517
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 18718,
+        "tokens_in": 1769,
+        "tokens_out": 1543
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 812,
+        "tokens_in": 1701,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 11391,
+        "tokens_in": 1944,
+        "tokens_out": 959
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 804,
+        "tokens_in": 254,
+        "tokens_out": 34
+      }
+    ]
   }
 ]
