@@ -4,6 +4,7 @@ Auto-generated. Most recent first. New reports prepend.
 
 | Date (UTC) | Trigger | Commit | Status | Duration | Report |
 |---|---|---|---|---|---|
+| 2026-12-02 06:58 | post-merge | `bd1d1cd` | PASS | 44s | [view](2026-12-02T06-58-09Z_bd1d1cd.md) |
 | 2026-12-01 21:41 | scheduled | `f859e2a` | PASS | 27s | [view](2026-12-01T21-41-08Z_f859e2a.md) |
 | 2026-11-30 22:30 | post-merge | `dec7c56` | PASS | 44s | [view](2026-11-30T22-30-35Z_dec7c56.md) |
 | 2026-11-30 14:05 | scheduled | `3b5f7ef` | PASS | 29s | [view](2026-11-30T14-05-51Z_3b5f7ef.md) |
