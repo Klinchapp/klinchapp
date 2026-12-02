@@ -6938,5 +6938,11 @@
         "tokens_out": 34
       }
     ]
+  },
+  {
+    "date": "2026-12-02T06:57:00.340Z",
+    "stage": "publish",
+    "file": "what-is-physical-ai-explained.mdx",
+    "status": "published"
   }
 ]
