@@ -1,0 +1,80 @@
+{
+  "slug": "ai-regulation-compliance-business",
+  "title": "AI Regulation & Compliance: What Business Owners Actually Need to Do in 2026",
+  "description": "As AI regulation tightens globally—from the EU AI Act to emerging frameworks in the US and UK—business owners face real compliance risks and legal uncertainty. This series cuts through the regulatory jargon and focuses on what small business owners, founders, and teams actually need to know: which regulations apply to you, how to audit your current AI use, what bias and transparency actually mean in practice, and how to build responsible AI workflows without paralyzing your business.",
+  "totalPosts": 7,
+  "tags": [
+    "ai-regulation",
+    "compliance",
+    "ai-governance",
+    "business-risk",
+    "small-business",
+    "legal",
+    "responsible-ai"
+  ],
+  "posts": [
+    {
+      "order": 1,
+      "topicTitle": "The EU AI Act Explained: What It Actually Means for Your Business",
+      "topicBrief": "Break down the EU AI Act's risk-based classification system (prohibited, high-risk, limited-risk, minimal-risk) in plain language. Focus on which categories affect small businesses most—especially customer-facing AI, hiring tools, and data processing. Explain what 'high-risk' means operationally, not legally. Include concrete examples: a chatbot for customer support, an AI tool screening resumes, a recommendation algorithm. Explain extraterritorial reach (affects US/UK companies selling to EU customers). Avoid theoretical compliance; focus on what a business owner needs to do differently on Monday morning.",
+      "targetSlug": "eu-ai-act-explained-small-business",
+      "targetKeyword": "EU AI Act compliance for small business",
+      "format": "deep-analysis",
+      "status": "pending"
+    },
+    {
+      "order": 2,
+      "topicTitle": "AI Compliance Audit: A Checklist for the Tools You're Already Using",
+      "topicBrief": "Create a practical, actionable audit checklist that walks business owners through the AI tools they currently use and identifies compliance gaps. Cover: customer-facing chatbots (data storage, disclosure), hiring/recruitment tools (bias, transparency), content generation tools (IP ownership, disclosure), data analytics tools (bias), and third-party integrations. For each category, provide 3-5 specific audit questions (e.g., 'Does your chatbot disclose it's AI?', 'Where is customer data stored?', 'Can you explain how the hiring tool makes decisions?'). Include a simple scoring system (low/medium/high risk). Make it downloadable/printable. This should feel like a tool they can use today, not a theoretical framework.",
+      "targetSlug": "ai-compliance-audit-checklist",
+      "targetKeyword": "AI compliance audit for businesses",
+      "format": "how-to-guide",
+      "status": "pending"
+    },
+    {
+      "order": 3,
+      "topicTitle": "AI Bias and Fairness: What 'Responsible AI' Actually Looks Like in Practice",
+      "topicBrief": "Explain AI bias and fairness in operational terms, not academic ones. Use real cases: Amsterdam's child-abuse prediction system ruled discriminatory, bias in hiring algorithms, disparate outcomes in lending. Explain what 'fairness' means (equal outcomes? Equal treatment? Context matters). Distinguish between bias in training data vs. bias in how the model is deployed. Focus on the business risk: legal liability, reputation damage, customer trust. Explain what auditing for bias looks like for small teams (you don't need a data science PhD). Cover: testing outcomes across demographic groups, tracking error rates by segment, documentation. Include a real example of how a small business would audit their hiring AI for gender or racial bias. Explain why this matters beyond compliance—it's a business continuity and trust issue.",
+      "targetSlug": "ai-bias-fairness-business-practice",
+      "targetKeyword": "AI bias fairness business compliance",
+      "format": "deep-analysis",
+      "status": "pending"
+    },
+    {
+      "order": 4,
+      "topicTitle": "Transparency and Explainability: Making AI Decisions You Can Actually Defend",
+      "topicBrief": "Tackle the 'black box' problem: regulators and customers increasingly demand to know how AI systems make decisions. Explain what transparency means operationally (documentation, auditability, explainability). Focus on high-risk decisions: hiring, credit decisions, content moderation, customer data handling. Explain the difference between transparency (what data was used?) and explainability (why did it choose this outcome?). Cover tools and practices small businesses can use: decision logging, model cards, impact assessments. Use a concrete scenario: a business owner needs to explain to a rejected candidate why the AI tool filtered them out. What documentation do they need? What can they actually say? Explain why this protects the business (defensibility in legal challenges) and builds customer trust.",
+      "targetSlug": "ai-transparency-explainability-business",
+      "targetKeyword": "AI transparency explainability requirements",
+      "format": "deep-analysis",
+      "status": "pending"
+    },
+    {
+      "order": 5,
+      "topicTitle": "AI Disclosure: When (and How) to Tell Your Customers You're Using AI",
+      "topicBrief": "Regulations increasingly require disclosure that AI was used in decisions or content. But disclosure is tricky: when is it legally required? When is it ethically required? When does it hurt trust? Explain the emerging legal landscape (EU AI Act, California requirements, emerging FTC guidance). Cover practical scenarios: customer service chatbots, AI-generated product descriptions, AI in hiring decisions, AI-generated social media content, recommendation algorithms. Explain the difference between technical disclosure ('this was AI-generated') and meaningful disclosure (explaining what the AI did and why it matters). Provide templates for different contexts. Address the trust paradox: disclosure can hurt trust if done poorly (generic 'powered by AI' labels fail) but builds trust if done well and contextually. Include real examples of disclosure done well and poorly.",
+      "targetSlug": "ai-disclosure-requirements-templates",
+      "targetKeyword": "AI disclosure requirements customers",
+      "format": "how-to-guide",
+      "status": "pending"
+    },
+    {
+      "order": 6,
+      "topicTitle": "Data Privacy and AI: The Difference Between GDPR and AI-Specific Rules",
+      "topicBrief": "Clarify the distinction between existing data privacy rules (GDPR, CCPA) and emerging AI-specific regulations. Explain how they interact: GDPR covers what data you can collect and use; AI regulation covers how you use it in automated decisions. Use scenarios: collecting customer data to train an AI model, using customer service interactions to improve a chatbot, sharing data with third-party AI vendors. Cover: data retention (how long can you keep training data?), consent (what does informed consent look like for AI?), data subject rights (can customers ask you to delete data used to train AI?), vendor responsibility (what do you need in contracts with AI tool providers?). Make it concrete: what does a compliant data-sharing agreement with an AI vendor look like? What questions should you ask? This should feel practical, not theoretical.",
+      "targetSlug": "gdpr-ai-regulation-data-privacy",
+      "targetKeyword": "GDPR AI regulation data privacy compliance",
+      "format": "deep-analysis",
+      "status": "pending"
+    },
+    {
+      "order": 7,
+      "topicTitle": "Building Responsible AI Into Your Workflow: A 30-Day Implementation Plan",
+      "topicBrief": "Move from understanding compliance to doing it. Provide a step-by-step 30-day implementation plan that walks a team through building responsible AI practices into their actual workflows. Break it into phases: Week 1 (inventory tools, assess risk), Week 2 (audit current practices, identify gaps), Week 3 (document decisions, build disclosure templates), Week 4 (implement changes, train team). For each week, provide 3-5 specific actions (e.g., 'Create a data inventory of what your chatbot collects', 'Draft a disclosure for your AI-generated product descriptions', 'Review vendor contracts for data handling clauses'). Include templates and checklists. Make it feel achievable for a small team (2-10 people). The goal is that by day 30, they have documented AI practices, clear responsibilities, and a framework for staying compliant as regulations evolve. Include a 'keep doing' section for ongoing compliance maintenance.",
+      "targetSlug": "responsible-ai-implementation-30-days",
+      "targetKeyword": "implement AI compliance 30 days",
+      "format": "how-to-guide",
+      "status": "pending"
+    }
+  ]
+}

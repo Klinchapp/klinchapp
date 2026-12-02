@@ -1,0 +1,79 @@
+{
+  "slug": "ai-privacy-local-first",
+  "title": "Privacy-First AI: Running AI Without Giving Up Your Data",
+  "description": "As AI becomes embedded in daily workflows, the question 'who else can see what you type?' has become urgent. This series explores the privacy risks of cloud-based AI, introduces local AI tools that keep your data on your device, and helps readers make informed choices about where they process sensitive information—from business data to personal documents.",
+  "totalPosts": 7,
+  "tags": [
+    "AI privacy",
+    "local AI",
+    "data security",
+    "small business",
+    "personal data",
+    "AI tools"
+  ],
+  "posts": [
+    {
+      "order": 1,
+      "topicTitle": "The Privacy Problem Nobody's Talking About: Where Your AI Data Actually Goes",
+      "topicBrief": "Establish the core privacy risk: when users input text into ChatGPT, Claude, or Gemini, that data trains models and may be retained by companies. Explain the difference between cloud processing (default for most AI tools) and local processing. Include real examples of data leaks or policy changes from major AI providers. Set up the tension: convenience vs. control.",
+      "targetSlug": "ai-privacy-problem-data-goes",
+      "targetKeyword": "where does my data go when I use AI",
+      "format": "deep-analysis",
+      "status": "pending"
+    },
+    {
+      "order": 2,
+      "topicTitle": "Local AI Explained: How to Run AI on Your Own Device Without the Internet",
+      "topicBrief": "Demystify local AI for a non-technical audience. Explain what 'running AI locally' means, why it's now practical in 2026 (smaller models, faster hardware), and what stays private when you do. Cover the trade-offs: speed, accuracy, ease of use. Mention practical examples like Ollama, Private GPT, or similar accessible tools. Make it clear this isn't just for data scientists.",
+      "targetSlug": "how-local-ai-works",
+      "targetKeyword": "how to run AI locally on your computer",
+      "format": "how-to-guide",
+      "status": "pending"
+    },
+    {
+      "order": 3,
+      "topicTitle": "Best Private AI Tools for Small Business: Local AI vs. Privacy-First Cloud Services",
+      "topicBrief": "Review and compare concrete tools in two categories: (1) local-first tools (Ollama, Private GPT, Open Interpreter), (2) privacy-focused cloud services (Kagi, Anthropic Claude with privacy terms, local Llama instances). Include pricing, ease of setup, what they're good for, and honest limitations. Use a comparison table. Help readers pick based on their actual workflow and sensitivity of data.",
+      "targetSlug": "best-private-ai-tools-small-business",
+      "targetKeyword": "private AI tools for business",
+      "format": "tool-review",
+      "status": "pending"
+    },
+    {
+      "order": 4,
+      "topicTitle": "Encrypting Sensitive Work: When and How to Use Private AI for Customer Data and Confidential Documents",
+      "topicBrief": "Take a practical stance: when does privacy-first AI matter most? For customer data, financial records, legal documents, healthcare info—the stakes are real. Walk through a realistic scenario: a small service business handling client information, a creator protecting unreleased work, a consultant with NDAs. Show how to integrate private AI into real workflows without slowing down work. Include specific tools and configurations.",
+      "targetSlug": "encrypting-sensitive-work-private-ai",
+      "targetKeyword": "how to protect sensitive data with AI",
+      "format": "how-to-guide",
+      "status": "pending"
+    },
+    {
+      "order": 5,
+      "topicTitle": "Reading the Fine Print: What AI Privacy Policies Actually Say (And What They Hide)",
+      "topicBrief": "Research and decode the actual terms of service from major AI platforms. What data do they retain? Can they use your inputs to train models? Do they sell or share data? Break down the legalese into plain language. Compare what OpenAI, Anthropic, Google, and privacy-focused alternatives actually promise. Include red flags to watch for and what 'enterprise' agreements do differently. Make it empowering, not alarmist.",
+      "targetSlug": "ai-privacy-policies-explained",
+      "targetKeyword": "what do AI privacy policies really say",
+      "format": "deep-analysis",
+      "status": "pending"
+    },
+    {
+      "order": 6,
+      "topicTitle": "The Privacy Trade-Off: What You Give Up (And What You Keep) When You Choose Each Option",
+      "topicBrief": "Take an opinionated stance on the false choice between 'privacy' and 'capability.' Argue that most users don't need to choose: use cloud AI for general tasks, local AI for sensitive work. Break down realistic scenarios: drafting marketing copy (cloud fine), processing customer names and details (local essential), brainstorming (cloud fine). Challenge the narrative that privacy means you're paranoid or slow. Help readers build a practical hybrid approach.",
+      "targetSlug": "privacy-tradeoff-ai-tools",
+      "targetKeyword": "privacy vs convenience in AI tools",
+      "format": "opinion",
+      "status": "pending"
+    },
+    {
+      "order": 7,
+      "topicTitle": "Your 30-Day Privacy Audit: Securing Your AI Workflows Right Now",
+      "topicBrief": "Provide a step-by-step audit checklist small business owners and creators can run this week. Steps: audit what AI tools you use, map which tools see sensitive data, classify data by sensitivity level, swap one tool per week for a private alternative if needed, test local AI for one real workflow. Make it concrete and time-bound. Include a decision tree: 'Should this task use local AI or cloud AI?' Include a downloadable mental model or worksheet concept.",
+      "targetSlug": "30-day-ai-privacy-audit",
+      "targetKeyword": "how to audit your AI tool privacy",
+      "format": "how-to-guide",
+      "status": "pending"
+    }
+  ]
+}
