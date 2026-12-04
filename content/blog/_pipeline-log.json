@@ -6944,5 +6944,105 @@
     "stage": "publish",
     "file": "what-is-physical-ai-explained.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-04T07:00:21.340Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "smaller-ai-models-better-performance",
+    "title": "Why Bigger AI Models Stopped Being Better (And When Smaller Actually Wins)",
+    "status": "rejected",
+    "qualityScore": 6,
+    "scores": {
+      "clarity": 8,
+      "actionability": 7,
+      "engagement": 8,
+      "accuracy": 5,
+      "overall": 6
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 10,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 20738,
+        "tokens_in": 3982,
+        "tokens_out": 1700
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 15135,
+        "tokens_in": 1872,
+        "tokens_out": 1231
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17609,
+        "tokens_in": 1483,
+        "tokens_out": 1357
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 874,
+        "tokens_in": 1462,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 21835,
+        "tokens_in": 3982,
+        "tokens_out": 1852
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 15191,
+        "tokens_in": 2024,
+        "tokens_out": 1397
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 12643,
+        "tokens_in": 1649,
+        "tokens_out": 1312
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 949,
+        "tokens_in": 1470,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 9891,
+        "tokens_in": 1943,
+        "tokens_out": 819
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 855,
+        "tokens_in": 284,
+        "tokens_out": 38
+      }
+    ]
   }
 ]
