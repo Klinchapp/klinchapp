@@ -7044,5 +7044,179 @@
         "tokens_out": 38
       }
     ]
+  },
+  {
+    "date": "2026-12-04T18:03:41.071Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "actual-ai-costs-small-business-2026",
+    "title": "The Real Numbers: What You'll Actually Spend on AI in 2026",
+    "status": "rejected",
+    "qualityScore": 6,
+    "scores": {
+      "clarity": 7,
+      "actionability": 8,
+      "engagement": 7,
+      "accuracy": 5,
+      "overall": 6
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 10,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 20197,
+        "tokens_in": 4029,
+        "tokens_out": 1623
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 14083,
+        "tokens_in": 1795,
+        "tokens_out": 1073
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 10337,
+        "tokens_in": 1325,
+        "tokens_out": 1148
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 869,
+        "tokens_in": 1306,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 22778,
+        "tokens_in": 4029,
+        "tokens_out": 2041
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17211,
+        "tokens_in": 2213,
+        "tokens_out": 1581
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 14967,
+        "tokens_in": 1833,
+        "tokens_out": 1592
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 894,
+        "tokens_in": 1750,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 9228,
+        "tokens_in": 1953,
+        "tokens_out": 790
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 893,
+        "tokens_in": 288,
+        "tokens_out": 40
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04T18:04:54.808Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "run-ai-locally-on-laptop-privacy",
+    "title": "Running AI on Your Own Devices: Local Models Without the Data Worries",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 9,
+      "engagement": 7,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 6,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 15150,
+        "tokens_in": 3982,
+        "tokens_out": 1267
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 9081,
+        "tokens_in": 1439,
+        "tokens_out": 1005
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 8286,
+        "tokens_in": 1257,
+        "tokens_out": 1035
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 870,
+        "tokens_in": 1193,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 8319,
+        "tokens_in": 1969,
+        "tokens_out": 701
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 785,
+        "tokens_in": 278,
+        "tokens_out": 38
+      }
+    ]
+  },
+  {
+    "date": "2026-12-04T18:04:54.814Z",
+    "stage": "publish",
+    "file": "run-ai-locally-on-laptop-privacy.mdx",
+    "status": "published"
   }
 ]
