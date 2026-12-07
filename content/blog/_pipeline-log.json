@@ -7218,5 +7218,73 @@
     "stage": "publish",
     "file": "run-ai-locally-on-laptop-privacy.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-07T22:48:17.341Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "best-small-language-models-business",
+    "title": "Best Small Language Models for Small Business Tasks (And When to Use Each)",
+    "status": "scheduled",
+    "qualityScore": 8,
+    "scores": {
+      "clarity": 8,
+      "actionability": 9,
+      "engagement": 7,
+      "accuracy": 7,
+      "overall": 8
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 6,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 22555,
+        "tokens_in": 4178,
+        "tokens_out": 1902
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 16277,
+        "tokens_in": 2074,
+        "tokens_out": 1693
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 18584,
+        "tokens_in": 1945,
+        "tokens_out": 1711
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 1172,
+        "tokens_in": 1869,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 9164,
+        "tokens_in": 1965,
+        "tokens_out": 783
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 863,
+        "tokens_in": 286,
+        "tokens_out": 42
+      }
+    ]
   }
 ]
