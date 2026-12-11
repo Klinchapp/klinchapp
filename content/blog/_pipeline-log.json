@@ -7292,5 +7292,73 @@
     "stage": "publish",
     "file": "best-small-language-models-business.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-11T02:34:15.616Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "measure-ai-roi-small-business",
+    "title": "Measuring Real ROI: Does This AI Actually Pay for Itself?",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 9,
+      "engagement": 8,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 6,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 19976,
+        "tokens_in": 4118,
+        "tokens_out": 1699
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 13284,
+        "tokens_in": 1871,
+        "tokens_out": 1557
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 15869,
+        "tokens_in": 1809,
+        "tokens_out": 1591
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 929,
+        "tokens_in": 1602,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 10267,
+        "tokens_in": 1958,
+        "tokens_out": 857
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 870,
+        "tokens_in": 271,
+        "tokens_out": 32
+      }
+    ]
   }
 ]
