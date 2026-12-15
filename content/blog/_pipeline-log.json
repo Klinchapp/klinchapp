@@ -7366,5 +7366,73 @@
     "stage": "publish",
     "file": "measure-ai-roi-small-business.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-15T06:33:42.373Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "ai-workflows-paid-off-week-one",
+    "title": "Five AI Workflows That Pay for Themselves in Week One",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 9,
+      "engagement": 7,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 6,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 19524,
+        "tokens_in": 4281,
+        "tokens_out": 1658
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 14476,
+        "tokens_in": 1830,
+        "tokens_out": 1518
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17920,
+        "tokens_in": 1770,
+        "tokens_out": 1640
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 1040,
+        "tokens_in": 1766,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 8356,
+        "tokens_in": 1963,
+        "tokens_out": 685
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 967,
+        "tokens_in": 271,
+        "tokens_out": 31
+      }
+    ]
   }
 ]
