@@ -7434,5 +7434,11 @@
         "tokens_out": 31
       }
     ]
+  },
+  {
+    "date": "2026-12-16T04:20:43.578Z",
+    "stage": "publish",
+    "file": "ai-workflows-paid-off-week-one.mdx",
+    "status": "published"
   }
 ]
