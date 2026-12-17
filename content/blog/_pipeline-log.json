@@ -7440,5 +7440,105 @@
     "stage": "publish",
     "file": "ai-workflows-paid-off-week-one.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-17T15:49:05.636Z",
+    "stage": "prepare",
+    "series": "ai-cost-efficiency-small-business",
+    "post": "cheap-ai-beats-enterprise-tools",
+    "title": "The Efficiency Paradox: Why Cheap AI Often Outperforms Enterprise Tools",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 8,
+      "engagement": 7,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 10,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 25606,
+        "tokens_in": 4255,
+        "tokens_out": 1957
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 20644,
+        "tokens_in": 2129,
+        "tokens_out": 1635
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 18315,
+        "tokens_in": 1887,
+        "tokens_out": 1700
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 1069,
+        "tokens_in": 1858,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 23936,
+        "tokens_in": 4255,
+        "tokens_out": 1933
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 19043,
+        "tokens_in": 2105,
+        "tokens_out": 1809
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17544,
+        "tokens_in": 2061,
+        "tokens_out": 1765
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 1093,
+        "tokens_in": 1923,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 12393,
+        "tokens_in": 1990,
+        "tokens_out": 979
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 1016,
+        "tokens_in": 282,
+        "tokens_out": 36
+      }
+    ]
   }
 ]
