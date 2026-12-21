@@ -7546,5 +7546,105 @@
     "stage": "publish",
     "file": "cheap-ai-beats-enterprise-tools.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-21T18:55:13.024Z",
+    "stage": "prepare",
+    "series": "ai-privacy-local-first",
+    "post": "ai-privacy-problem-data-goes",
+    "title": "The Privacy Problem Nobody's Talking About: Where Your AI Data Actually Goes",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 7,
+      "engagement": 8,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 10,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 26587,
+        "tokens_in": 3980,
+        "tokens_out": 2226
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 5457,
+        "tokens_in": 2398,
+        "tokens_out": 434
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 4268,
+        "tokens_in": 686,
+        "tokens_out": 307
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 845,
+        "tokens_in": 465,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 26710,
+        "tokens_in": 3980,
+        "tokens_out": 2069
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 20111,
+        "tokens_in": 2241,
+        "tokens_out": 1625
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 16002,
+        "tokens_in": 1877,
+        "tokens_out": 1628
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 1100,
+        "tokens_in": 1786,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 9099,
+        "tokens_in": 1933,
+        "tokens_out": 760
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 878,
+        "tokens_in": 273,
+        "tokens_out": 34
+      }
+    ]
   }
 ]
