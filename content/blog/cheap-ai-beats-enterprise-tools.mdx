@@ -51,19 +51,19 @@ A fintech company restructured its AI infrastructure to combine both approaches�
 Use this checklist:
 
 **Stay enterprise if:**
-- Your workload is <10,000 queries/month (the operational overhead of small models outweighs cost savings)
+- Your query volume is low enough that the setup and upkeep of a smaller model would cost more than the savings
 - Compliance mandates audit trails or SLA guarantees
 - Your team lacks ML infrastructure skills
 - You need broad language support or genuinely variable task types
 
 **Switch to small models if:**
-- Your workload is >50,000 queries/month on a single, well-defined task
+- You run high volumes of one single, well-defined task, where per-query savings add up
 - The task has a clear schema (invoicing, classification, extraction, routing)
 - You can tolerate occasional errors (or have a feedback loop to fine-tune)
 - Your team has basic Python/deployment comfort
 
 **Run hybrid if:**
-- 70%+ of queries are routine; <30% need frontier reasoning
+- Most of your queries are routine, and only a minority need frontier reasoning
 - You have both high-volume and high-complexity tasks
 - Your budget allows for two tooling layers
 
@@ -73,7 +73,7 @@ The 2026 AI paradigm shift isn't "bigger models"—it's fit. Compact models like
 
 ### What's the threshold before small models make financial sense?
 
-Roughly 20,000 queries/month on a single task type. Below that, enterprise's operational simplicity wins. Above it, small model ROI compounds quickly—a workflow that pays for itself quickly almost always runs on specialized models, not generalists.
+There's no universal number, because it depends on your task and your current tooling costs. At low volume, enterprise's operational simplicity wins. As volume on a single task type grows, small model ROI compounds quickly—a workflow that pays for itself quickly almost always runs on specialized models, not generalists.
 
 ### Can I fine-tune small models on my own proprietary data?
 
@@ -99,4 +99,4 @@ Can you define success in a single sentence? Can you show 500+ examples of corre
 
 ---
 
-**The paradox dissolves once you stop thinking "enterprise vs. small" and start thinking "tool fit." In 2026, the winning move is ruthless specialization: use the smallest model that solves your problem, reserve expensive generalists for genuine novelty, and measure total cost of ownership—not just per-query price. If you're running 50,000+ queries/month on a single, well-defined task, benchmark a fine-tuned small model against your current platform. The data often reveals significant opportunities for optimization.**
+**The paradox dissolves once you stop thinking "enterprise vs. small" and start thinking "tool fit." In 2026, the winning move is ruthless specialization: use the smallest model that solves your problem, reserve expensive generalists for genuine novelty, and measure total cost of ownership—not just per-query price. If you're running high volumes of a single, well-defined task, benchmark a fine-tuned small model against your current platform. The data often reveals significant opportunities for optimization.**

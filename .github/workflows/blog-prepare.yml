@@ -34,6 +34,11 @@ jobs:
           GOOGLE_AI_API_KEY: ${{ secrets.GOOGLE_AI_API_KEY }}
         run: node scripts/blog-pipeline.mjs prepare
 
+      - name: Validate blog MDX
+        # Fails the job BEFORE anything is committed if any post would break
+        # `next build` (2026-12-18: "<10,000" in a post broke every deploy).
+        run: node scripts/validate-blog-mdx.mjs
+
       - name: Commit and push
         run: |
           git config user.name "Kira (Blog Pipeline)"

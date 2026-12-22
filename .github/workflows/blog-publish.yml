@@ -37,6 +37,11 @@ jobs:
           SUPABASE_SERVICE_ROLE_KEY: ${{ secrets.SUPABASE_SERVICE_ROLE_KEY }}
         run: node scripts/blog-pipeline.mjs publish
 
+      - name: Validate blog MDX
+        # Fails the job BEFORE anything is committed if any post would break
+        # `next build` (2026-12-18: "<10,000" in a post broke every deploy).
+        run: node scripts/validate-blog-mdx.mjs
+
       - name: Commit and push
         id: commit
         run: |

@@ -28,6 +28,10 @@ jobs:
 
       - run: npm ci
 
+      - name: Validate blog MDX
+        # Build only compiles published posts; this also covers scheduled/rejected ones.
+        run: node scripts/validate-blog-mdx.mjs
+
       - name: Build
         run: npm run build
 
