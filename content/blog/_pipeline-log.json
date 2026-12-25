@@ -7720,5 +7720,11 @@
         "tokens_out": 32
       }
     ]
+  },
+  {
+    "date": "2026-12-25T16:37:37.405Z",
+    "stage": "publish",
+    "file": "how-local-ai-works.mdx",
+    "status": "published"
   }
 ]
