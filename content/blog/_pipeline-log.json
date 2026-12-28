@@ -7726,5 +7726,73 @@
     "stage": "publish",
     "file": "how-local-ai-works.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-28T19:59:54.874Z",
+    "stage": "prepare",
+    "series": "ai-privacy-local-first",
+    "post": "best-private-ai-tools-small-business",
+    "title": "Best Private AI Tools for Small Business: Local AI vs. Privacy-First Cloud Services",
+    "status": "scheduled",
+    "qualityScore": 7,
+    "scores": {
+      "clarity": 8,
+      "actionability": 9,
+      "engagement": 7,
+      "accuracy": 6,
+      "overall": 7
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 6,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 19420,
+        "tokens_in": 4333,
+        "tokens_out": 1602
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 14186,
+        "tokens_in": 1774,
+        "tokens_out": 1553
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17971,
+        "tokens_in": 1805,
+        "tokens_out": 1673
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 900,
+        "tokens_in": 1831,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 8371,
+        "tokens_in": 1950,
+        "tokens_out": 680
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 701,
+        "tokens_in": 274,
+        "tokens_out": 30
+      }
+    ]
   }
 ]
