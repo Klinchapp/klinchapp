@@ -7800,5 +7800,73 @@
     "stage": "publish",
     "file": "best-private-ai-tools-small-business.mdx",
     "status": "published"
+  },
+  {
+    "date": "2026-12-31T17:08:47.895Z",
+    "stage": "prepare",
+    "series": "ai-privacy-local-first",
+    "post": "encrypting-sensitive-work-private-ai",
+    "title": "Encrypting Sensitive Work: When and How to Use Private AI for Customer Data and Confidential Documents",
+    "status": "scheduled",
+    "qualityScore": 8,
+    "scores": {
+      "clarity": 8,
+      "actionability": 9,
+      "engagement": 8,
+      "accuracy": 7,
+      "overall": 8
+    },
+    "final_provider": "claude-haiku",
+    "total_attempts": 6,
+    "attempts": [
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 17396,
+        "tokens_in": 4220,
+        "tokens_out": 1504
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 13219,
+        "tokens_in": 1676,
+        "tokens_out": 1468
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 10810,
+        "tokens_in": 1720,
+        "tokens_out": 1397
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 758,
+        "tokens_in": 1366,
+        "tokens_out": 51
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 10020,
+        "tokens_in": 1944,
+        "tokens_out": 853
+      },
+      {
+        "provider": "claude-haiku",
+        "attempt": 1,
+        "status": "success",
+        "latency_ms": 596,
+        "tokens_in": 277,
+        "tokens_out": 35
+      }
+    ]
   }
 ]
